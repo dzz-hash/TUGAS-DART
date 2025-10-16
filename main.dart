@@ -16,11 +16,14 @@ void main() async {
 
   // ===== 2. List Mata Kuliah =====
   List<String> mataKuliah = [
-    'Pemrograman Mobile',
-    'Struktur Data',
-    'Basis Data',
-    'Pemrograman Web',
-    'Jaringan Komputer',
+    "Bahasa Indonesia",
+    "Pengembangan Diri",
+    "Keamanan Informasi",
+    "Keamanan Jaringan",
+    "Pemrograman Mobile 2",
+    "Pemrograman Web 1",
+    "Sistem Informasi Enterprise",
+    "Sistem Mikroprosesor",
   ];
 
   // ===== 3. Input Harapan Nilai untuk Setiap Matkul =====
@@ -48,6 +51,5 @@ void main() async {
 Future<void> tampilkanMotivasi() async {
   await Future.delayed(Duration(seconds: 2)); // simulasi delay async
   print('Kesuksesan dimulai dari langkah, bukan angan yang mewah');
-   print('Jangan pernah menyerah karena lelah, karena impian butuh darah');
-
+  print('Jangan pernah menyerah karena lelah, karena impian butuh darah');
 }
